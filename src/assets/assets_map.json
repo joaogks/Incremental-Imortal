@@ -1,0 +1,191 @@
+{
+  "spritesheets": [
+    {
+      "image": "Spritesheet - Expansion/uipack_rpg_sheet.png",
+      "xml": "Spritesheet - Expansion/uipack_rpg_sheet.xml"
+    },
+    {
+      "image": "Spritesheet - Adventure/spritesheet-double.png",
+      "xml": "Spritesheet - Adventure/spritesheet-double.xml"
+    },
+    {
+      "image": "Spritesheet - Adventure/spritesheet-default.png",
+      "xml": "Spritesheet - Adventure/spritesheet-default.xml"
+    }
+  ],
+  "ui": {
+    "PANEL_MAIN":            { "texture": "panel_brown.png",                "edge": 6 },
+    "PANEL_LIGHT":           { "texture": "panel_beigeLight.png",           "edge": 6 },
+    "PANEL_INSET":           { "texture": "panelInset_brown.png",           "edge": 5 },
+    "PANEL_INSET_LIGHT":     { "texture": "panelInset_beige.png",           "edge": 5 },
+    "PANEL_BLUE":            { "texture": "panel_blue.png",                 "edge": 6 },
+    "PANEL_BEIGE":           { "texture": "panel_beige.png",                "edge": 6 },
+    "BUTTON_MAIN":           { "texture": "buttonLong_brown.png",           "edge": 10 },
+    "BUTTON_MAIN_PRESSED":   { "texture": "buttonLong_brown_pressed.png",   "edge": 10 },
+    "UPGRADE_ICON_FRAME":    { "texture": "panel_brown_corners_bimg.png",   "edge": 16 },
+    "MINIMAP_ARROW":         { "texture": "minimap_arrow_bimg.png" },
+    "BUTTON_BLUE":           { "texture": "buttonLong_blue.png",            "edge": 10 },
+    "BUTTON_BLUE_PRESSED":   { "texture": "buttonLong_blue_pressed.png",    "edge": 10 },
+    "BUTTON_GREY":           { "texture": "buttonLong_grey.png",            "edge": 10 },
+    "BUTTON_GREY_PRESSED":   { "texture": "buttonLong_grey_pressed.png",    "edge": 10 },
+    "BUTTON_BEIGE":          { "texture": "buttonLong_beige.png",           "edge": 10 },
+    "BUTTON_BEIGE_PRESSED":  { "texture": "buttonLong_beige_pressed.png",   "edge": 10 },
+    "BAR_BG_LEFT":           { "texture": "barBack_horizontalLeft.png" },
+    "BAR_BG_MID":            { "texture": "barBack_horizontalMid.png" },
+    "BAR_BG_RIGHT":          { "texture": "barBack_horizontalRight.png" },
+    "BAR_GREEN_LEFT":        { "texture": "barGreen_horizontalLeft.png" },
+    "BAR_GREEN_MID":         { "texture": "barGreen_horizontalMid.png" },
+    "BAR_GREEN_RIGHT":       { "texture": "barGreen_horizontalRight.png" },
+    "BAR_RED_LEFT":          { "texture": "barRed_horizontalLeft.png" },
+    "BAR_RED_MID":           { "texture": "barRed_horizontalMid.png" },
+    "BAR_RED_RIGHT":         { "texture": "barRed_horizontalRight.png" },
+    "BAR_BLUE_LEFT":         { "texture": "barBlue_horizontalLeft.png" },
+    "BAR_BLUE_MID":          { "texture": "barBlue_horizontalBlue.png" },
+    "BAR_BLUE_RIGHT":        { "texture": "barBlue_horizontalRight.png" },
+    "ICON_CHECK":            { "texture": "iconCheck_bronze.png" },
+    "ICON_CROSS":            { "texture": "iconCross_brown.png" },
+    "ARROW_LEFT":            { "texture": "arrowBrown_left.png" },
+    "ARROW_RIGHT":           { "texture": "arrowBrown_right.png" },
+    "CURSOR_HAND":           { "texture": "cursorHand_blue.png" },
+    "COMBO_ICON_FRAME":      { "texture": "panel_brown_damagedimg.png", "edge": 16 }
+  },
+  "phaseColors": {
+    "1": {
+      "upgradeCard": "#9b4b2f",
+      "comboCard": "#31103f",
+      "comboBought": "#064e3b",
+      "upgradePanel": "#4f2c18",
+      "topHUD": "#4f2c18",
+      "bottomStatus": "#4f2c18",
+      "centerPanel": "#4f2c18",
+      "infoPanel": "#4f2c18",
+      "tabButton": "#bd8308"
+    },
+    "2": {
+      "upgradeCard": "#3b0d10",
+      "comboCard": "#31103f",
+      "comboBought": "#064e3b",
+      "upgradePanel": "#4f2c18",
+      "topHUD": "#4f2c18",
+      "bottomStatus": "#4f2c18",
+      "centerPanel": "#4f2c18",
+      "infoPanel": "#4f2c18",
+      "tabButton": "#bd8308"
+    }
+  },
+  "avatars": {
+    "1": [
+      "placeholders/test1.png",
+      "placeholders/test2.png",
+      "placeholders/test3.png",
+      "placeholders/test4.png"
+    ],
+    "2": {
+      "tierBased": true,
+      "upgradeKey": "CRESCER",
+      "tiers": [
+        { "minLevel": 0, "images": ["phase2/avatar1/3fetus1.png", "phase2/avatar1/3fetus2.png", "phase2/avatar1/3fetus3.png", "phase2/avatar1/3fetus4.png", "phase2/avatar1/3fetus5.png"] },
+        { "minLevel": 1, "images": ["phase2/avatar2/6month_upgrade (2).png", "phase2/avatar2/6month_upgrade2.png", "phase2/avatar2/6month_upgrade3.png"] },
+        { "minLevel": 2, "images": ["phase2/avatar3/9month_upgrade.png", "phase2/avatar3/9month_upgrade2.png", "phase2/avatar3/9month_upgrade3.png", "phase2/avatar3/9month_upgrade4.png", "phase2/avatar3/9month_upgrade5.png"] }
+      ]
+    }
+  },
+  "particlesConfig": {
+    "FLAGELO": {
+      "sprite": "ICON_PARTICLE_FLAGELO",
+      "scale": 0.6,
+      "pointToCenter": true,
+      "movementSpeed": 0.5,
+      "movementAmplitude": 10,
+      "phase": 1,
+      "bounds": { "w": 130, "h": 200, "offsetX": -250, "offsetY": 20 }
+    },
+    "MITOCONDRIA": {
+      "sprite": "ICON_PARTICLE_MITOCONDRIA",
+      "scale": 0.4,
+      "pointToCenter": true,
+      "movementSpeed": 1.0,
+      "movementAmplitude": 20,
+      "phase": 1,
+      "bounds": { "w": 250, "h": 250, "offsetX": 0, "offsetY": 0 }
+    },
+    "SENSORES": {
+      "sprite": "ICON_PARTICLE_SENSORES",
+      "scale": 0.5,
+      "pointToCenter": false,
+      "movementSpeed": 2.0,
+      "movementAmplitude": 5,
+      "phase": 1,
+      "bounds": { "w": 200, "h": 200, "offsetX": 150, "offsetY": 0 }
+    },
+    "HIDRODINAMICO": {
+      "sprite": "ICON_PARTICLE_HIDRODINAMICO",
+      "scale": 0.45,
+      "pointToCenter": false,
+      "movementSpeed": 1.5,
+      "movementAmplitude": 30,
+      "phase": 1,
+      "bounds": { "w": 350, "h": 150, "offsetX": 0, "offsetY": 0 }
+    }
+  },
+  "sprites": {
+    "ICON_PARTICLE_FLAGELO": "particles/carbon_particle.png",
+    "ICON_PARTICLE_MITOCONDRIA": "particles/mitocondria_particle.png",
+    "ICON_PARTICLE_SENSORES": "particles/sensor_particle.png",
+    "ICON_PARTICLE_HIDRODINAMICO": "particles/hidro_particle.png",
+    "ICON_FLAGELO":          "placeholders/sperm_upgrade3.png",
+    "ICON_MITOCONDRIA":      "placeholders/sperm_upgrade2.png",
+    "ICON_SENSORES":         "placeholders/sperm_upgrade.png",
+    "ICON_HIDRODINAMICO":    "placeholders/sperm_upgrade4.png",
+    "ICON_DIVISAO":          "phase2/cell_upgrade.png",
+    "ICON_CORDAO":           "phase2/belical_upgrade.png",
+    "ICON_NEURAL":           "phase2/multiplier_upgrade.png",
+    "ICON_CHUTE":            "phase2/kick_upgrade.png",
+    "ICON_CRESCER":          "phase2/9month_upgrade.png",
+    "ICON_CONSCIENCIA":      "placeholders/Pregnancy Multiplier.png",
+    "ICON_GENETIC_POINTS":   "placeholders/geneticpoints.png",
+    "ICON_PPC":              "placeholders/PPC.svg",
+    "ICON_PPS":              "placeholders/active_skill.svg",
+    "ICON_CRITICO":          "placeholders/critical.svg",
+    "ICON_GENETICPOINTS":    "placeholders/geneticpoints.png",
+    "ICON_ALMA":             "placeholders/prestige_coin.png",
+    "ICON_ACTIVE_SKILL":     "placeholders/active_skill.svg",
+    "ICON_PREGNANCY_MULT":   "placeholders/Pregnancy Multiplier.png",
+    "ICON_SKILLTREE":        "placeholders/skilltree_placeholder.png",
+    "UPGRADE_ARROW":       "placeholders/UPGRADE_ARROW.png",
+    "SKILLTREE_ICON_INFANCIA":  "placeholders/skilltree_placeholder.png",
+    "SKILLTREE_ICON_ADULTA":    "placeholders/skilltree_placeholder.png",
+    "SKILLTREE_BG_LOCKED":      "placeholders/before_unlock.png",
+    "SKILLTREE_BG_UNLOCKED":    "placeholders/after_unlock.png",
+    "CURSOR_POINTER":      "cursor/pointer_a.png",
+    "CURSOR_CLICK":        "cursor/hand_small_point.png",
+    "CURSOR_UPGRADE":      "cursor/cursor_upgrade.png",
+    "CURSOR_DRAG":         "cursor/hand_small_closed.png",
+    "ICON_CHECKMARK":      "placeholders/icon_checkmark.png",
+    "ICON_LOCK":           "placeholders/lock.png",
+    "BG_PHASE_1":          "placeholders/background.png",
+    "BG_PHASE_2":          "phase2/background_phase2.png"
+  },
+  "audio": {
+    "masterVolume": 0.8,
+    "bgmVolume": 0.5,
+    "sfxVolume": 0.7,
+
+    "bgm": {
+      "PHASE_1":            "audio/bgm/phase_1.mp3",
+      "PHASE_TRANSITION":   "audio/bgm/phase_transition.mp3",
+      "SKILLTREE":          "audio/bgm/skilltree.mp3"
+    },
+
+    "sfx": {
+      "CLICK":       [1.0, 0.05, 440, 0.0, 0.02, 0.05, 0, 1.2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0.6, 0.01],
+      "CLICK_CRIT":  [1.0, 0, 232, 0.01, 0.04, 0.07, 0, 2.8, 9, 0, 0, 0, 0, 0, 0, 0.1, 0, 0.81, 0.04, 0, 662],
+      "BUY":         [0.7, 0, 430, 0.01, 0.01, 0.22, 0, 2.4, 0, 0, 360, 0.06, 0, 0, 0, 0, 0, 0.91, 0, 0, 164],
+      "BUY_FAIL":    [0.6, 0.0,  150, 0.0,  0.04, 0.08, 3, 0.5, -5, 0, 0, 0, 0, 0.15, 0, 0, 0, 0.3, 0.02],
+      "PRESTIGE":    [1.8, 0.01, 280, 0.05, 0.25, 0.45, 1, 1.8, 15, 0, 300, 0.12, 0, 0, 0, 0, 0.08, 0.7, 0.05, 0.1],
+      "SUCCESS":     [1.5, 0.02, 520, 0.03, 0.15, 0.30, 0, 1.4, 12, 0, 250, 0.08, 0, 0, 0, 0, 0, 0.6, 0.04],
+      "FAIL":        [0.8, 0.0,  120, 0.0,  0.06, 0.15, 2, 0.4, -20, 0, 0, 0, 0, 0.2, 0, 0, 0, 0.2, 0.03],
+      "PHASE_TRANSITION": [1.6, 0.02, 380, 0.04, 0.20, 0.35, 1, 1.6, 12, 0, 280, 0.10, 0, 0, 0, 0, 0.05, 0.65, 0.04]
+    }
+  }
+}

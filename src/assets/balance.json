@@ -1,0 +1,237 @@
+{
+  "general": {
+    "baseClickValue": 1
+  },
+  "phases": {
+    "1": {
+      "nameKey": "PHASE_1",
+      "meta": 10000,
+      "avatarKey": "AVATAR_SPERM",
+      "bgKey": "BG_PHASE_1",
+      "minigame": {
+        "enabled": true,
+        "targetClicks": 30,
+        "timeLimitSeconds": 10,
+        "failCooldownSeconds": 15
+      },
+      "upgrades": ["FLAGELO", "MITOCONDRIA", "SENSORES", "HIDRODINAMICO"]
+    },
+    "2": { 
+      "nameKey": "PHASE_2", 
+      "meta": 500000,     
+      "avatarKey": "AVATAR_SPERM", 
+      "bgKey": "BG_PHASE_2", 
+      "upgrades": ["DIVISAO_CELULAR", "CORDAO_UMBILICAL", "DESENVOLVIMENTO_NEURAL", "CHUTE_BARRIGA", "CRESCER"] 
+    },
+    "3": { "nameKey": "PHASE_3", "meta": 5000000,    "avatarKey": "AVATAR_SPERM", "bgKey": "BG_PHASE_1", "upgrades": [] },
+    "4": { "nameKey": "PHASE_4", "meta": 50000000,   "avatarKey": "AVATAR_SPERM", "bgKey": "BG_PHASE_1", "upgrades": [] },
+    "5": {
+      "nameKey": "PHASE_5", "meta": 500000000, "avatarKey": "AVATAR_SPERM", "bgKey": "BG_PHASE_1",
+      "minigame": {
+        "enabled": true,
+        "targetClicks": 40,
+        "timeLimitSeconds": 8,
+        "failCooldownSeconds": 15
+      },
+      "upgrades": []
+    },
+    "6": { "nameKey": "PHASE_6", "meta": 5000000000, "avatarKey": "AVATAR_SPERM", "bgKey": "BG_PHASE_1", "upgrades": [] },
+    "7": { "nameKey": "PHASE_7", "meta": null,        "avatarKey": "AVATAR_SPERM", "bgKey": "BG_PHASE_1", "upgrades": [] }
+  },
+  "upgrades": {
+    "FLAGELO": {
+      "baseCost": 10,
+      "costMultiplier": 1.15,
+      "baseValue": 1,
+      "type": "PPC_ADDITIVE",
+      "phase": 1,
+      "nameKey": "UPG_F1_CARBON_TAIL",
+      "descKey": "UPG_F1_CARBON_TAIL_DESC",
+      "iconKey": "ICON_FLAGELO"
+    },
+    "MITOCONDRIA": {
+      "baseCost": 25,
+      "costMultiplier": 1.15,
+      "baseValue": 0.5,
+      "type": "PPS_ADDITIVE",
+      "reqPreviousUpg": "FLAGELO",
+      "reqPreviousLvl": 5,
+      "phase": 1,
+      "nameKey": "UPG_F1_MITOCHONDRIA",
+      "descKey": "UPG_F1_MITOCHONDRIA_DESC",
+      "iconKey": "ICON_MITOCONDRIA"
+    },
+    "SENSORES": {
+      "baseCost": 100,
+      "costMultiplier": 1.25,
+      "baseValue": 2,
+      "type": "CRIT",
+      "reqPreviousUpg": "MITOCONDRIA",
+      "reqPreviousLvl": 5,
+      "phase": 1,
+      "nameKey": "UPG_F1_SENSORS",
+      "descKey": "UPG_F1_SENSORS_DESC",
+      "iconKey": "ICON_SENSORES"
+    },
+    "HIDRODINAMICO": {
+      "baseCost": 75,
+      "costMultiplier": 1.20,
+      "baseValue": 5,
+      "type": "PPS_MULTIPLICATIVE",
+      "reqPreviousUpg": "SENSORES",
+      "reqPreviousLvl": 5,
+      "phase": 1,
+      "nameKey": "UPG_F1_HYDRO",
+      "descKey": "UPG_F1_HYDRO_DESC",
+      "iconKey": "ICON_HIDRODINAMICO"
+    },
+    "DIVISAO_CELULAR": {
+      "baseCost": 500,
+      "costMultiplier": 1.15,
+      "baseValue": 10,
+      "type": "PPS_ADDITIVE",
+      "phase": 2,
+      "nameKey": "UPG_F2_DIVISAO",
+      "descKey": "UPG_F2_DIVISAO_DESC",
+      "iconKey": "ICON_DIVISAO"
+    },
+    "CORDAO_UMBILICAL": {
+      "baseCost": 1500,
+      "costMultiplier": 1.25,
+      "baseValue": 5,
+      "type": "PPC_ADDITIVE",
+      "reqPreviousUpg": "DIVISAO_CELULAR",
+      "reqPreviousLvl": 5,
+      "phase": 2,
+      "nameKey": "UPG_F2_CORDAO",
+      "descKey": "UPG_F2_CORDAO_DESC",
+      "iconKey": "ICON_CORDAO"
+    },
+    "DESENVOLVIMENTO_NEURAL": {
+      "baseCost": 5000,
+      "costMultiplier": 1.5,
+      "baseValue": 2,
+      "type": "GLOBAL_MULTIPLIER",
+      "reqPreviousUpg": "CORDAO_UMBILICAL",
+      "reqPreviousLvl": 5,
+      "phase": 2,
+      "nameKey": "UPG_F2_NEURAL",
+      "descKey": "UPG_F2_NEURAL_DESC",
+      "iconKey": "ICON_NEURAL"
+    },
+    "CHUTE_BARRIGA": {
+      "baseCost": 25000,
+      "costMultiplier": 1,
+      "baseValue": 1000,
+      "baseCooldown": 20,
+      "soulChance": 0.0,
+      "type": "ACTIVE_BURST",
+      "reqPreviousUpg": "DESENVOLVIMENTO_NEURAL",
+      "reqPreviousLvl": 5,
+      "isSkill": true,
+      "phase": 2,
+      "nameKey": "UPG_F2_CHUTE",
+      "descKey": "UPG_F2_CHUTE_DESC",
+      "iconKey": "ICON_CHUTE"
+    },
+    "CRESCER": {
+      "baseCost": 100000,
+      "costMultiplier": 2.5,
+      "baseValue": 5,
+      "type": "SYNERGY_CLICK_PPS",
+      "reqPreviousUpg": "DESENVOLVIMENTO_NEURAL",
+      "reqPreviousLvl": 10,
+      "phase": 2,
+      "nameKey": "UPG_F2_CRESCER",
+      "descKey": "UPG_F2_CRESCER_DESC",
+      "iconKey": "ICON_CRESCER"
+    }
+  },
+  "combos": {
+       "COMBO_HIPERPLASIA": {
+      "reqUpgrade": "DIVISAO_CELULAR",
+      "reqLevel": 10,
+      "cost": 10000,
+      "upgradeA": "DIVISAO_CELULAR",
+      "upgradeB": "CORDAO_UMBILICAL",
+      "effect": "FRENZY_PPS_ON_CLICKS",
+      "effectClickThreshold": 50,
+      "effectDuration": 10,
+      "effectMultiplier": 2,
+      "phase": 2,
+      "nameKey": "COMBO_F2_HIPERPLASIA",
+      "descKey": "COMBO_F2_HIPERPLASIA_DESC"
+    },
+       "COMBO_HOMEOSTASE": {
+      "reqUpgrade": "DESENVOLVIMENTO_NEURAL",
+      "reqLevel": 10,
+      "cost": 100000,
+      "upgradeA": "DESENVOLVIMENTO_NEURAL",
+      "upgradeB": "DIVISAO_CELULAR",
+      "effect": "PPS_TO_CONSCIOUSNESS",
+      "effectPercent": 0.01,
+      "phase": 2,
+      "nameKey": "COMBO_F2_HOMEOSTASE",
+      "descKey": "COMBO_F2_HOMEOSTASE_DESC"
+    },
+    "COMBO_NUTRICAO": {
+      "reqUpgrade": "CORDAO_UMBILICAL",
+      "reqLevel": 10,
+      "cost": 110000,
+      "upgradeA": "CORDAO_UMBILICAL",
+      "upgradeB": "DESENVOLVIMENTO_NEURAL",
+      "effect": "CLICK_CONSCIOUSNESS_BURST",
+      "effectChance": 0.005,
+      "phase": 2,
+      "nameKey": "COMBO_F2_NUTRICAO",
+      "descKey": "COMBO_F2_NUTRICAO_DESC"
+    },
+         "COMBO_REFLEXO_NEURAL": {
+      "reqUpgrade": "DESENVOLVIMENTO_NEURAL",
+      "reqLevel": 10,
+      "cost": 75000,
+      "upgradeA": "DESENVOLVIMENTO_NEURAL",
+      "upgradeB": "CHUTE_BARRIGA",
+      "effect": "CONSCIOUSNESS_DOUBLE_ON_KICK",
+      "effectDuration": 15,
+      "effectMultiplier": 2,
+      "phase": 2,
+      "nameKey": "COMBO_F2_REFLEXO_NEURAL",
+      "descKey": "COMBO_F2_REFLEXO_NEURAL_DESC"
+    },
+     "COMBO_ESPASMOS": {
+      "reqUpgrade": "CHUTE_BARRIGA",
+      "reqLevel": 10,
+      "cost": 120000,
+      "upgradeA": "CHUTE_BARRIGA",
+      "upgradeB": "CRESCER",
+      "effect": "CRIT_BURST_ON_KICK",
+      "effectChance": 0.10,
+      "phase": 2,
+      "nameKey": "COMBO_F2_ESPASMOS",
+      "descKey": "COMBO_F2_ESPASMOS_DESC"
+    }
+  },
+  "critical": {
+    "baseChance": 0,
+    "chancePerLevel": 2,
+    "baseMultiplier": 1.5,
+    "multiplierPerLevel": 0.25,
+    "maxChance": 75
+  },
+  "prestige": {
+    "catchUpBonusPerPhase": 0.20,
+    "soulPointsBase": 1,
+    "prestigePhases": [1, 5, 7],
+    "phasesUnlockedOnPrestige": {
+      "1": [2, 3, 4, 5],
+      "5": [6, 7],
+      "7": []
+    }
+  },
+  "velhice": {
+    "diasIniciais": 100,
+    "minutosPerDia": 1,
+    "diasBonusVigor": 25
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "name": "gdd-incremental",
+  "version": "1.0.0",
+  "description": "",
+  "main": "main.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "start": "electron .",
+    "make-exe": "npm run build && electron-builder --win"
+  },
+  "build": {
+    "appId": "com.gdd.ciclo",
+    "directories": {
+      "output": "release"
+    },
+    "win": {
+      "target": "dir"
+    },
+    "files": [
+      "dist/**/*",
+      "src/assets/**/*",
+      "main.js",
+      "preload.js",
+      "package.json"
+    ]
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "electron": "^41.1.1",
+    "electron-builder": "^26.8.1",
+    "vite": "^8.0.3"
+  },
+  "dependencies": {
+    "howler": "^2.2.4",
+    "zustand": "^5.0.12"
+  }
+}
